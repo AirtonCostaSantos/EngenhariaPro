@@ -1,0 +1,7 @@
+{
+  "name": "EngenhariaPro - Orçamentação Inteligente",
+  "description": "Plataforma profissional para orçamentação técnica de obras civis, elétricas e hidráulicas, baseada em normas NBR e composições SINAPI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
